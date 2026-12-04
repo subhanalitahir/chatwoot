@@ -9,6 +9,8 @@ from typing import Any
 
 import requests
 
+import utils.transport
+import utils.session
 GITHUB_API = "https://api.github.com"
 LINEAR_API = "https://api.linear.app/graphql"
 
